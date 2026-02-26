@@ -1,0 +1,5 @@
+{
+  "name": "SEO Conflict Analyzer",
+  "description": "Analyze two blog posts to see if they compete for the same Google Search queries using Gemini with Search Grounding.",
+  "requestFramePermissions": []
+}
